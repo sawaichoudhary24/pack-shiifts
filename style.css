@@ -1,0 +1,791 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+@keyframes circle {
+    0% {
+        background-color: var(--bluecolor);
+    }
+
+    50% {
+        background-color: var(--yellowcolor);
+    }
+
+    100% {
+        background-color: var(--bluecolor);
+    }
+}
+
+@keyframes carmove{
+    0%{
+        position: fixed;
+       bottom: 0;
+        left: 0%;
+    }
+
+    100%{
+        position: fixed;
+       bottom: 0;
+        left: 100%;
+    }
+}
+
+:root {
+    --bluecolor: #005EAD;
+    --yellowcolor: #fee13c;
+    --blackcolor: black;
+    --whitecolor: white;
+}
+
+
+
+header {
+    width: 100%;
+    box-shadow: 0px 0px 10px 4px #ccc;
+    padding: 10px 0px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+
+.innerheader {
+    max-width: 1200px;
+
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.inner-1 {
+    width: 20%;
+
+}
+
+.inner-2 {
+    width: 20%;
+
+}
+
+.inner-2 button {
+    background-color: var(--bluecolor);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 40px 40px 0px 40px;
+    padding: 16px 28px;
+    display: flex;
+    gap: 20px;
+    animation: circle 1s 3s linear infinite;
+}
+
+
+
+/* --start to banner-- */
+
+
+
+#banner {
+    width: 100%;
+    padding: 80px 0px;
+    background-image: url(./images/banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+
+.bannerinner {
+    max-width: 1200px;
+    /* flex-wrap: wrap; */
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#banner .left {
+    width: 65%;
+    color: var(--whitecolor);
+
+}
+
+
+#banner .left h1 {
+    padding: 20px 0px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+#banner .left h3 {
+    padding: 20px 0px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+#banner .left h4 {
+    padding: 20px 0px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+#banner .right1 {
+    width: 30%;
+    background-color: #f3f3f3;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+
+
+
+}
+.right1  input{
+    width: 90%;
+    margin-bottom: 10px;
+    padding: 0px 10px;
+}
+
+.sawai07{
+    width: 90%;
+    justify-content: space-between;
+    display: flex;
+}
+
+.sawai08{
+    width: 30%;
+}
+.sawai08 input{
+    width: 120px;
+   padding: 0px 10px;
+}
+
+.sawai09 {
+    width: 30%;
+}
+.sawai09 button{
+    padding: 0px 10px;
+    width: 120px;
+    height: 32px;
+    color: black;
+    background-color: yellow;
+    border: none;
+    font-size: 17px;
+}
+
+.sawai10{
+    width: 90%;
+}
+
+
+
+
+
+.king button{
+    width: 100%;
+    height: 30px;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    border: none;
+}
+
+#banner .right1 h3 {
+    padding: 15px 0px;
+    text-align: center;
+}
+.right1 input{
+    display: flex;
+    flex-direction: column;
+    line-height: 30px;
+}
+
+
+
+
+.main-1 {
+    width: 100%;
+
+    text-align: center;
+    margin: auto;
+    padding: 20px 0px;
+}
+
+.main-1 h1 {
+
+    font-size: 30px;
+
+}
+
+
+
+.main-2 {
+    max-width: 1200px;
+
+    display: flex;
+    flex-wrap: wrap;
+    margin: 40px auto;
+    text-align: center;
+
+}
+
+.mainbox {
+    width: 31%;
+
+    align-items: center;
+
+    border-radius: 20px;
+
+    margin: 2% 1%;
+
+
+}
+
+
+.mainbox iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+
+.mainbox h2 {
+
+    color: var(--bluecolor);
+}
+
+
+.sawai {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+
+
+
+}
+
+.sawai h2 {
+    font-size: 30px;
+}
+
+
+.sawai-1 {
+    width: 100%;
+
+
+    background-color: #ccc;
+    display: flex;
+}
+
+.sawaiinner {
+
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.ws {
+    width: 45%;
+    border-radius: 20px;
+    background-color: var(--whitecolor);
+    margin: 20px auto;
+    justify-content: space-evenly;
+}
+
+.ws img {
+    width: 100%;
+
+    border-radius: 20px 20px 0px 0px;
+}
+
+.ws h2 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+}
+
+.ws p {
+    color: var(--blackcolor);
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0px 10px;
+}
+
+.ws button {
+    width: 150px;
+    height: 40px;
+    color: var(--blackcolor);
+    background-color: var(--yellowcolor);
+    margin: 20px 30%;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+
+}
+
+.why {
+    width: 100%;
+   
+
+}
+
+
+.whyinner {
+    max-width: 1200px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+.whyinner h2 {
+    font-size: 30px;
+    margin: 20px;
+}
+
+
+.whyinner h3 {
+    text-align: center;
+    font-size: 25px;
+    margin: 20px;
+}
+
+
+.why-2 {
+    width: 100%;
+
+
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.whybox {
+    width: 22%;
+    height: 150px;
+    background-color: #ccc;
+    border-radius: 20px;
+    margin: 10px;
+
+}
+
+.whyup {
+    width: 100%;
+   
+    /* border: 2px solid red; */
+}
+
+.whydown {
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.whyup img {
+    width: 30%;
+    height: 80%;
+    margin: 10px auto;
+
+}
+
+
+
+.our-1 {
+    width: 100%;
+
+    background-color: var(--bluecolor);
+}
+
+.our-2 {
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+.our-2 h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.our-2 p {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--whitecolor);
+    margin: 20px;
+}
+
+.our-3 {
+    width: 100%;
+
+
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+
+.our-4 {
+    width: 15%;
+    /* height: 200px; */
+    margin: 10px 10px;
+
+
+
+}
+
+.our-4 img {
+    margin: 25px auto;
+    text-align: center;
+
+}
+
+.our-4 p {
+    margin: auto;
+}
+
+.our-4 h3 {
+    color: var(--whitecolor);
+}
+
+
+
+
+
+
+
+
+
+    
+   
+
+
+.pr {
+    width: 100%;
+
+    background-color: #ccc;
+
+}
+
+.pr-1 {
+    max-width: 1200px;
+
+    margin: auto;
+
+
+
+}
+
+.pr-1 h2 {
+    margin: auto;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px 0px;
+
+
+}
+
+.pr-2 {
+    width: 100%;
+
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pr-3 {
+    width: 17%;
+
+    padding: 30px 0px;
+    margin: auto;
+}
+
+.pr-3 img {
+    border-radius: 10px;
+    margin: auto;
+
+}
+
+
+
+.sr {
+    width: 100%;
+
+    margin: auto;
+
+    background-color: var(--whitecolor);
+}
+
+.sr-1 {
+    max-width: 1200px;
+
+    margin: auto;
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+.sr-1 h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: auto;
+    text-align: center;
+}
+
+
+.sc {
+    width: 100%;
+
+    margin: auto;
+}
+
+.sc-1 {
+    max-width: 1200px;
+
+    margin: auto;
+    text-align: center;
+
+
+}
+
+.sc-2 {
+    width: 70%;
+
+    background-color: #ccc;
+    margin: 40px auto;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.sc-2 img {
+    font-size: 20px;
+    color:
+        var(--yellowcolor);
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.sc-2 h2 {
+    font-size: 30px;
+    margin: auto;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.sc-2 p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: auto;
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+.sc-2 button {
+    background-color: var(--bluecolor);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 40px 40px 0px 40px;
+    padding: 16px 28px;
+    display: flex;
+    gap: 20px;
+    animation: circle 1s 3s linear infinite;
+    margin: 20px auto;
+    text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+.footer {
+    width: 100%;
+    height: 100px;
+    background-image: linear-gradient(to top, #0148b9f7 0%, #005bea 100%);
+}
+
+.inner-footer {
+    max-width: 1100px;
+    height: 5px;
+    margin: auto;
+    display: flex;
+    padding: 30px 0px;
+    border-bottom: 2px solid white;
+    justify-content: space-between;
+}
+
+.inner-left {
+    margin-left: 10px;
+}
+
+.inner-right {
+    display: flex;
+    font-size: 18px;
+    color: white;
+    margin-right: 10px;
+}
+
+.inner-right:hover {
+    color: #FFCF3F;
+    cursor: pointer;
+}
+
+.bottom-footer {
+    max-width: 1100px;
+    margin: auto;
+    color: white;
+}
+
+.bottom-footer p {
+    margin-top: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+@keyframes truck {
+    0% {
+        top: 92%;
+        left: 0%;
+    }
+
+    100% {
+        top: 92%;
+        left: 100%;
+    }
+}
+
+.truck-icon {
+    width: 1100px;
+    position: fixed;
+    animation: truck 8s 0s infinite linear;
+}
+
+.truck-wheel {
+    position: relative;
+
+}
+
+.wheel-1 {
+    position: absolute;
+    top: 66%;
+    left: 8%;
+}
+
+.wheel-2 {
+    position: absolute;
+    top: 66%;
+    left: 2%;
+}
+
+.media {
+    display: none;
+}
+
+
+
+.customer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0px;
+}
+
+.heading {
+    max-width: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.heading h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #035FAE;
+}
+
+.blue-box {
+    max-width: 850px;
+    height: 312px;
+    padding: 20px;
+    margin: 20px 100px;
+    background-color: #3F7BD9;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0px 0px 10px 1px rgba(103, 102, 102, 0.849);
+}
+
+.yellow-box {
+    width: 168px;
+    height: 200px;
+    background-color: yellow;
+    position: absolute;
+    top: 20%;
+    left: -10%;
+    border-radius: 0px 10px 0px 10px;
+    box-shadow: 0px 0px 10px 1px rgba(103, 102, 102, 0.849);
+}
+
+.yellow-box img {
+    width: 120px;
+    height: 120px;
+    margin: 15px 24px;
+
+}
+
+.yellow-box h4 {
+    font-size: 18px;
+    text-align: center;
+}
+
+.blue-boxinner {
+    width: 70%;
+    position: absolute;
+    top: 40%;
+    left: 17%;
+    color: white;
+}
+
+.blue-boxinner p {
+    font-size: 20px;
+}
+
+.blue-boxinner img {
+    position: absolute;
+    top: -35%;
+    left: -4%;
+}
+
+
